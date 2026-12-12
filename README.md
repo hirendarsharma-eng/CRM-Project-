@@ -124,7 +124,7 @@ The `insights` sheet contains pivot tables for:
 ```
 ├── crm_project.xlsx      # Dataset, pivot tables and dashboard
 ├── README.md             # Project documentation
-└── screenshots/          # Dashboard images (optional)
+└── screenshots/          # Dashboard images
 ```
 
 ## How to Use
